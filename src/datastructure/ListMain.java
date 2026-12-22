@@ -126,11 +126,9 @@ public class ListMain {
                             default:
                                 JOptionPane.showMessageDialog(null, "Not A Choice");
                         }
-                    }
-                    
+                    }                    
                     break;
-                
-                    
+                                    
                 case "3":
                     JOptionPane.showMessageDialog(null, "Not Developed Yet..");
                     break;
