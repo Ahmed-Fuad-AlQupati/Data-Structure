@@ -35,7 +35,7 @@ public class LinkedList {
         while(after != null){
             if(after.data.equalsIgnoreCase(afterData)){                
                 temp.next = after.next;
-                after.next = temp;
+                after.next = temp;                
                 break;
             }
             after = after.next;
